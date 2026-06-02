@@ -1,3 +1,13 @@
 spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  ai:
+    openai:
+      api-key: ${OPENAPI_API_KEY}
+      chat:
+        model: gpt-4o-mini
+        temperature: 0.8
   application:
     name: budgeting
